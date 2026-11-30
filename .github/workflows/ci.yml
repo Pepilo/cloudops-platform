@@ -29,6 +29,7 @@ jobs:
       POSTGRES_PASSWORD: taskflow_test_password
       POSTGRES_DB: taskflow_test_db
       POSTGRES_HOST: localhost
+      PYTHONPATH: application
     
     steps:
       - name: Checkout repository
