@@ -15,7 +15,7 @@ jobs:
         image: postgres:16
         env:
           POSTGRES_USER: taskflow_test_user
-          POSTGRES_PASSWORD: tasflo_test_password
+          POSTGRES_PASSWORD: taskflow_test_password
           POSTGRES_DB: tasflow_test_db
         ports:
           - 5432:5432
