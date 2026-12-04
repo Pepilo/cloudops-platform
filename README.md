@@ -13,7 +13,11 @@ The main objective of this project is to strengthen my skills in core DevOps too
 Rather than studying each technology independently, I aim to combine them in a realistic, end-to-end use case, gaining practical experience in how they interact to build, deploy, automate, and monitor a cloud-native application.
 
 ## Architecture
-*To be documented as the project progresses.*
+CloudOps Platform is built around a containerized FastAPI application backed by PostgreSQL.
+
+Docker Compose manages the local environment, while GitHub Actions automates testing and Docker image publishing to GitHub Container Registry (GHCR).
+
+The platform will progressively evolve towards an Azure-based Kubernetes infrastructure, provisioned with Ansible and monitored with Prometheus and Grafana.
 
 ## Technology Stack
 
