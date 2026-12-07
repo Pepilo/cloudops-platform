@@ -1,0 +1,12 @@
+---
+- name: Configure linux servers
+  hosts: local
+  become: true
+
+  tasks:
+    - name: Install required packages
+      apt:
+        name:
+          - curl
+          - htop
+        state: present
