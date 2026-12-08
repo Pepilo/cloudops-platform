@@ -6,7 +6,13 @@
   tasks:
     - name: Install required packages
       apt:
-        name:
-          - curl
-          - htop
+        name: "{{ packages }}"
         state: present
+
+    - name: Generate application configuration
+      template:
+        src: ../templates/app.conf.j2
+        dest: /etc/cloudops-platform.conf
+        owner: root
+        group: root
+        mode: '0644'

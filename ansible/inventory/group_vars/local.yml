@@ -1,0 +1,8 @@
+---
+packages:
+  - curl
+  - htop
+  - git
+
+app_name: cloudops-platform
+app_environment: development
